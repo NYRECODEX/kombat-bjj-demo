@@ -1,0 +1,8 @@
+:root{
+--bg:#14110a;--bgr:20 17 10;--bg2:#262013;--ink:#fffaf0;--mute:#c9bda1;--line:#4a4029;
+--p:#f5b50a;--onp:#14110a;--a:#ffe39a;--ona:#14110a;--r:10px;
+--disp:'Russo One',Impact,sans-serif;--body:Hind,Arial,sans-serif;--dw:400;--ds:normal;--dc:uppercase;--dt:0;
+--h1:clamp(3.3rem,18vw,10.5rem);--h1b:clamp(1.45rem,7.6vw,4.3rem);--h1l:.95;--h2:clamp(2.1rem,5.4vw,4rem);--h1d:min(11.8vw,23vh,10.5rem);--h1bd:min(4.9vw,9.6vh,4.3rem);
+--pos:50% 45%;--posm:50% 45%;--foto:contrast(1.08);
+}
+.week,.day-tabs{--days:6}
